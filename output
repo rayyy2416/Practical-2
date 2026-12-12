@@ -1,0 +1,23 @@
+=== College Record Digitization System ===
+
+1. Add New Student Record
+2. Display All Student Records
+3. Search Student by Roll Number
+4. Exit
+Enter your choice: 1
+
+--- Enter Details for Student 1 ---
+Enter Roll Number: 14
+Enter Name: Riya 
+Enter Course: AiMl
+Enter Admission Year: 2026
+---------------------
+Record saved successfully!
+
+1. Add New Student Record
+2. Display All Student Records
+3. Search Student by Roll Number
+4. Exit
+Enter your choice: 4
+
+Exiting system. Goodbye!
